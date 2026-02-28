@@ -1,0 +1,9 @@
+sentence-transformers
+faiss-cpu
+numpy
+langchain
+langchain-community
+langchain-core
+langchain-openai
+python-dotenv
+langchain-google-genai

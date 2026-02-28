@@ -1,0 +1,14 @@
+# Environment
+.env
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Embeddings (large binary files, regenerate with vector_store.py)
+embeddings/
+
+# Conda
+.conda/
